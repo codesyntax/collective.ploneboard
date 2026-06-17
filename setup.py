@@ -1,5 +1,5 @@
-from setuptools import setup, find_packages
-import os
+
+from setuptools import find_packages, setup
 
 version = '1.0.0a2.dev0'
 
@@ -48,7 +48,7 @@ setup(name='collective.ploneboard',
           'plone.api',
           'plone.app.dexterity',
           'plone.supermodel',
-          'plone.namedfile[blobs]',
+          'plone.namedfile',
           'z3c.jbot',
       ],
       extras_require={'test': ['plone.app.testing']},
@@ -57,6 +57,4 @@ setup(name='collective.ploneboard',
       [z3c.autoinclude.plugin]
       target = plone
       """,
-      setup_requires=["PasteScript"],
-      paster_plugins=["templer.localcommands"],
       )
