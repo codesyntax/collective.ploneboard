@@ -8,10 +8,10 @@
 
   <i18n:registerTranslations directory="locales"/>
 
-  <includeDependencies package="." />
+  <!-- <includeDependencies package="." /> -->
 
   <include package="z3c.jbot" file="meta.zcml" />
-  <browser:jbot directory="overrides" />
+  <!-- <browser:jbot directory="overrides" /> -->
 
   <include package=".browser" />
 
