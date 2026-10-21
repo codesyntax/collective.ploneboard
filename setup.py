@@ -1,5 +1,5 @@
 
-from setuptools import find_packages, setup
+from setuptools import find_namespace_packages, setup
 
 version = '1.0.0a2.dev0'
 
@@ -38,9 +38,8 @@ setup(name='collective.ploneboard',
       author_email='info@kitconcept.com',
       url='http://github.com/collective/collective.ploneboard/',
       license='gpl',
-      packages=find_packages('src'),
+      packages=find_namespace_packages('src', include=['collective', 'collective.*']),
       package_dir={'': 'src'},
-      namespace_packages=['collective', ],
       include_package_data=True,
       zip_safe=False,
       install_requires=[
